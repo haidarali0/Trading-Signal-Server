@@ -13,7 +13,9 @@ Trading Signal Server is a human-in-the-loop crypto analysis and signal research
 The platform is intended primarily for medium- and longer-timeframe research, not latency-sensitive scalping. Market-data and model-provider requests take time, so it is not designed for second- or subsecond trade execution.
 
 It helps with two practical challenges:
+
 <b>Structuring market context:</b> It combines candles, indicators, and optional order-flow, news, and quantitative data into a consistent format for model analysis.
+
 <b>Evaluating model outputs:</b> Results can vary with models, prompts, and settings. Historical backtests let you compare configurations and explore which performed better in the tested sample.
 
 ## Key Capabilities

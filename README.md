@@ -8,7 +8,14 @@
   <img src="https://img.shields.io/badge/Status-Active-4CAF50?style=for-the-badge" alt="Status Active" />
 </p>
 
-AI-powered crypto market analysis and signal platform for live signal generation, historical backtesting, quantitative modeling, Telegram alerts, and local dashboard control.
+Trading Signal Server is a human-in-the-loop crypto analysis and signal research platform, not an automated trading bot or a standalone AI trading algorithm. It helps you configure supported LLMs, provide them with structured market context, and evaluate their outputs—harnessing their capabilities rather than competing with them. It generates analysis and signals, with optional alerts; you review them and decide whether or how to act. It does not place trades for you.
+
+The platform is intended primarily for medium- and longer-timeframe research, not latency-sensitive scalping. Market-data and model-provider requests take time, so it is not designed for second- or subsecond trade execution.
+
+It helps with two practical challenges:
+
+Structuring market context: It combines candles, indicators, and optional order-flow, news, and quantitative data into a consistent format for model analysis.
+Evaluating model outputs: Results can vary with models, prompts, and settings. Historical backtests let you compare configurations and explore which performed better in the tested sample.
 
 ## Key Capabilities
 

@@ -443,7 +443,7 @@ def test_extension_catalog_lists_plugins_and_documented_skills():
         assert ('preprocessor', 'fibonacci') in entries
         assert ('preprocessor', 'price_change') in entries
         assert {name for kind, name in entries if kind == 'preprocessor'} == {
-            'none', 'fibonacci', 'price_change'
+            'none', 'fibonacci', 'price_change', 'social_mood'
         }
         assert ('skill', 'default') in entries
         assert 'General market-analysis guidance' in entries[('skill', 'default')]['description']

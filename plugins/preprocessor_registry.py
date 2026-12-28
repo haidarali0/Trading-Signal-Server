@@ -15,6 +15,10 @@ BUILTIN_PREPROCESSORS = {
         "plugins.preprocessors.price_change",
         "PriceChangePreprocessor",
     ),
+    "social_mood": (
+        "plugins.preprocessors.social_mood",
+        "SocialMoodPreprocessor",
+    ),
 }
 
 
@@ -30,7 +34,7 @@ def load_preprocessor(name: str) -> PreprocessingPlugin:
     else:
         raise ValueError(
             f"Unknown preprocessor '{plugin_name}'. Use 'none', 'fibonacci', "
-            "'price_change', "
+            "'price_change', 'social_mood', "
             "or a module.path:ClassName reference."
         )
 

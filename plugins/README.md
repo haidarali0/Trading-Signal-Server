@@ -23,10 +23,11 @@ plugin guide](docs/inference/model/README.md).
 
 Implement `plugins.PreprocessingPlugin.transform(market_data)`. Return a JSON-serializable dictionary of derived features. Do not replace source market data; the runner stores non-empty results under `derived_features` using the selected plugin name. Preprocessors run in order, and later preprocessors receive earlier derived features.
 
-Select built-ins with `--preprocessors none`, `fibonacci`, or `price_change`, or use an installed implementation with `--preprocessors package.module:ClassName`.
+Select built-ins with `--preprocessors none`, `fibonacci`, `price_change`, or `social_mood`, or use an installed implementation with `--preprocessors package.module:ClassName`.
 
 - [No-op preprocessor](docs/preprocessors/none/README.md)
 - [Fibonacci preprocessor](docs/preprocessors/fibonacci/README.md)
 - [Price-change preprocessor](docs/preprocessors/price_change/README.md)
+- [Social-mood preprocessor](docs/preprocessors/social_mood/README.md) (calls the AssetFeed API; needs `ASSETFEED_API_KEY`)
 
 Backtests provide only data available at the historical evaluation point. Custom preprocessors should likewise avoid introducing future data or making hidden network calls.
